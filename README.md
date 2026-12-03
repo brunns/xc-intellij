@@ -53,11 +53,3 @@ Clean
 ```sh
 ./gradlew clean
 ```
-
-### hello
-
-Test task
-
-```sh
-echo "Hello from xc"
-```
